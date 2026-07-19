@@ -13,17 +13,23 @@ export default function Location() {
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      gsap.fromTo(
-        ".loc-fade",
-        { opacity: 0, y: 30 },
-        {
-          opacity: 1,
-          y: 0,
-          duration: 1,
-          stagger: 0.12,
-          scrollTrigger: { trigger: ref.current, start: "top 80%" },
-        }
-      );
+      gsap.utils.toArray(".loc-fade").forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        const mid = ref.current.getBoundingClientRect().left + ref.current.offsetWidth / 2;
+        const fromLeft = rect.left + rect.width / 2 < mid;
+        gsap.fromTo(
+          el,
+          { opacity: 0, y: 24, x: fromLeft ? -28 : 28 },
+          {
+            opacity: 1,
+            y: 0,
+            x: 0,
+            duration: 1,
+            ease: "power3.out",
+            scrollTrigger: { trigger: ref.current, start: "top 80%" },
+          }
+        );
+      });
     }, ref);
     return () => ctx.revert();
   }, []);
