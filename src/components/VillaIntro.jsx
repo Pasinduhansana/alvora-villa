@@ -62,20 +62,26 @@ export default function VillaIntro() {
         }
       );
 
-      gsap.fromTo(
-        ".intro-fade",
-        { opacity: 0, y: 40 },
-        {
-          opacity: 1,
-          y: 0,
-          duration: 1,
-          stagger: 0.15,
-          scrollTrigger: {
-            trigger: sectionRef.current,
-            start: "top 70%",
-          },
-        }
-      );
+      gsap.utils.toArray(".intro-fade").forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        const mid = sectionRef.current.getBoundingClientRect().left + sectionRef.current.offsetWidth / 2;
+        const fromLeft = rect.left + rect.width / 2 < mid;
+        gsap.fromTo(
+          el,
+          { opacity: 0, y: 24, x: fromLeft ? -28 : 28 },
+          {
+            opacity: 1,
+            y: 0,
+            x: 0,
+            duration: 1,
+            ease: "power3.out",
+            scrollTrigger: {
+              trigger: sectionRef.current,
+              start: "top 70%",
+            },
+          }
+        );
+      });
     }, sectionRef);
     return () => ctx.revert();
   }, []);
