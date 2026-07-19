@@ -15,8 +15,8 @@ export const villa = {
     "Tucked behind swaying palms a few minutes from the shoreline of Kalutara, Alvora Villa is a private sanctuary where warm Sri Lankan hospitality meets refined, unhurried living. Every room opens toward light and garden air; every evening ends beside still water.",
   longDescription:
     "Alvora Villa was built for slow mornings and long evenings — a private four-bedroom retreat set within a walled tropical garden, minutes from Kalutara's shoreline. Inside, natural stone, dark timber and soft linen create a calm that never feels staged. Outside, a private pool catches the last light of day. This is not a hotel. It is a home, held for you alone.",
-  heroImage: heroBg,
-  heroVideo: "", // optional mp4 url placeholder
+  heroImage: heroBg.src || heroBg,
+  heroVideo: "/LandingVideo.mp4",
 };
 
 export const stats = [
