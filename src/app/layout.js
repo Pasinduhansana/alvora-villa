@@ -1,6 +1,7 @@
 import "./globals.css";
 import { CurrencyProvider } from "@/context/CurrencyContext";
 import OpenAnimation from "@/components/OpenAnimation";
+import ReducedMotionHandler from "@/components/ReducedMotionHandler";
 
 // Fonts (Cormorant Garamond + Jost) are loaded via @font-face in
 // globals.css using the Google Fonts CDN, rather than next/font, so the
@@ -27,10 +28,11 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en">
+      <html lang="en" suppressHydrationWarning>
       <body className="bg-charcoal-950 text-sand-100 font-sans antialiased">
         <CurrencyProvider>
           <OpenAnimation>{children}</OpenAnimation>
+          <ReducedMotionHandler />
         </CurrencyProvider>
       </body>
     </html>

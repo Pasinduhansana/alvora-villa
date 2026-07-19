@@ -10,6 +10,7 @@ import Location from "@/components/Location";
 import Contact from "@/components/Contact";
 import WhatsAppButton from "@/components/WhatsAppButton";
 import Footer from "@/components/Footer";
+import ScrollExperience from "@/components/ScrollExperience";
 
 export default function Home() {
   return (
@@ -26,6 +27,7 @@ export default function Home() {
       <Contact />
       <Footer />
       <WhatsAppButton />
+      <ScrollExperience />
     </main>
   );
 }
