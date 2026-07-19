@@ -49,7 +49,7 @@ export default function ScrollRevealImages() {
   }, []);
 
   return (
-    <section ref={sectionRef} className="relative py-16 md:py-24 px-6 md:px-12 overflow-hidden">
+    <section ref={sectionRef} className="scroll-reveal-section relative py-16 md:py-24 px-6 md:px-12 overflow-hidden">
       <div className="max-w-[1600px] mx-auto">
         <div className="space-y-6 md:space-y-8">
           {images.map((img, i) => (

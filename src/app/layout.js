@@ -28,8 +28,14 @@ export const metadata = {
 
 export default function RootLayout({ children }) {
   return (
-      <html lang="en" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <body className="bg-charcoal-950 text-sand-100 font-sans antialiased">
+        <script
+          dangerouslySetInnerHTML={{
+            __html: `document.addEventListener("DOMContentLoaded",function(){document.querySelectorAll("[fdprocessedid]").forEach(function(e){e.removeAttribute("fdprocessedid")})})`,
+          }}
+          suppressHydrationWarning
+        />
         <CurrencyProvider>
           <OpenAnimation>{children}</OpenAnimation>
           <ReducedMotionHandler />

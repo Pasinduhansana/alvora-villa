@@ -72,11 +72,12 @@ export default function Hero() {
       ref={containerRef}
       className="relative h-[100svh] w-full overflow-hidden flex flex-col justify-end"
     >
-      <div className="absolute inset-0">
-        <div
+      <div className="absolute inset-0 overflow-hidden">
+        <img
           ref={imgRef}
-          className="absolute inset-0 -top-[10%] h-[120%] bg-cover bg-center"
-          style={{ backgroundImage: `url(${villa.heroImage})` }}
+          src={villa.heroImage}
+          alt={villa.name}
+          className="absolute inset-0 -top-[10%] h-[120%] w-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-t from-charcoal-950 via-charcoal-950/30 to-charcoal-950/50" />
         <div className="absolute inset-0 bg-gradient-to-b from-charcoal-950/60 via-transparent to-transparent" />
