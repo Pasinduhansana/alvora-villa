@@ -48,6 +48,7 @@ export default function Navbar() {
   const shadowAlpha = progress * 0.2;
 
   const textDelay = Math.max(0, Math.min(1, (progress - 0.55) / 0.45));
+  const navShift = ip(0, 60);
 
   return (
     <header
@@ -55,7 +56,7 @@ export default function Navbar() {
       style={{ paddingTop: headerPy, paddingBottom: headerPy }}
     >
       <div
-        className="mx-auto flex items-center justify-between px-6 md:px-10"
+        className="mx-auto flex items-center justify-between px-6 md:px-10 relative"
         style={{
           maxWidth: maxW,
           backgroundColor: `rgba(10,10,10,${bgOpacity})`,
@@ -97,7 +98,13 @@ export default function Navbar() {
           </span>
         </a>
 
-        <nav className="hidden lg:flex items-center gap-10">
+        <nav
+          className="hidden lg:flex items-center gap-10 absolute top-1/2"
+          style={{
+            left: '50%',
+            transform: `translate(calc(-50% - ${navShift}px), -50%)`,
+          }}
+        >
           {navLinks.map((link) => (
             <a
               key={link.label}
