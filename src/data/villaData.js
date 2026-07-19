@@ -3,6 +3,7 @@
 // Edit everything here. No content is hardcoded in components.
 // Prices are stored in LKR (base currency). USD is derived via exchangeRate.
 // ============================================================
+import heroBg from "../assets/landingBg.webp";
 
 export const exchangeRate = 300; // 1 USD = 300 LKR (adjust as needed)
 
@@ -14,8 +15,7 @@ export const villa = {
     "Tucked behind swaying palms a few minutes from the shoreline of Kalutara, Alvora Villa is a private sanctuary where warm Sri Lankan hospitality meets refined, unhurried living. Every room opens toward light and garden air; every evening ends beside still water.",
   longDescription:
     "Alvora Villa was built for slow mornings and long evenings — a private four-bedroom retreat set within a walled tropical garden, minutes from Kalutara's shoreline. Inside, natural stone, dark timber and soft linen create a calm that never feels staged. Outside, a private pool catches the last light of day. This is not a hotel. It is a home, held for you alone.",
-  heroImage:
-    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=2400&auto=format&fit=crop",
+  heroImage: heroBg,
   heroVideo: "", // optional mp4 url placeholder
 };
 
@@ -190,14 +190,78 @@ export const experiences = [
 
 // ------------------------------------------------------------
 export const facilities = [
-  { name: "Swimming Pool", icon: "Waves" },
-  { name: "Free WiFi", icon: "Wifi" },
-  { name: "Air Conditioning", icon: "Snowflake" },
-  { name: "Private Parking", icon: "CircleParking" },
-  { name: "Restaurant / Dining", icon: "UtensilsCrossed" },
-  { name: "Garden", icon: "Trees" },
-  { name: "24/7 Security", icon: "ShieldCheck" },
-  { name: "Room Service", icon: "BellRing" },
+  {
+    name: "Swimming Pool",
+    icon: "Waves",
+    image:
+      "https://images.unsplash.com/photo-1571896349842-33c89424de2d?q=80&w=1800&auto=format&fit=crop",
+    description:
+      "A 15-metre private pool fringed by tropical palms, with submerged sun loungers and soft LED lighting that turns the water to liquid amber at dusk.",
+    features: ["Heated option", "Infinity edge", "Pool towels", "Outdoor shower"],
+  },
+  {
+    name: "Free WiFi",
+    icon: "Wifi",
+    image:
+      "https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1800&auto=format&fit=crop",
+    description:
+      "High-speed fibre-optic WiFi reaches every room, veranda and garden corner — seamless connectivity for work, streaming or simply staying in touch.",
+    features: ["Fiber optic", "Mesh network", "No time limit", "Smart TV ready"],
+  },
+  {
+    name: "Air Conditioning",
+    icon: "Snowflake",
+    image:
+      "https://images.unsplash.com/photo-1616594039964-ae9021a400a0?q=80&w=1800&auto=format&fit=crop",
+    description:
+      "Silent, individually controlled climate systems in every bedroom maintain your ideal tropical temperature, day or night.",
+    features: ["Individual control", "Silent operation", "Ceiling fans", "Blackout blinds"],
+  },
+  {
+    name: "Private Parking",
+    icon: "CircleParking",
+    image:
+      "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1800&auto=format&fit=crop",
+    description:
+      "A secure gated driveway with space for up to three vehicles, direct villa access, and 24-hour monitored entry for complete peace of mind.",
+    features: ["Gated entry", "CCTV monitored", "EV charger", "Bicycle storage"],
+  },
+  {
+    name: "Restaurant & Dining",
+    icon: "UtensilsCrossed",
+    image:
+      "https://images.unsplash.com/photo-1602002418082-a4443e081dd1?q=80&w=1800&auto=format&fit=crop",
+    description:
+      "Handcrafted Sri Lankan and international cuisine served wherever you wish — your private veranda, the garden pavilion, or beside the pool.",
+    features: ["Private chef", "Local produce", "Dietary needs", "In-villa dining"],
+  },
+  {
+    name: "Garden",
+    icon: "Trees",
+    image:
+      "https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?q=80&w=1800&auto=format&fit=crop",
+    description:
+      "An acre of landscaped tropical gardens with winding stone paths, frangipani trees, a koi pond, and a dedicated herb garden for the villa kitchen.",
+    features: ["Koi pond", "Herb garden", "Sun loungers", "Evening lighting"],
+  },
+  {
+    name: "24/7 Security",
+    icon: "ShieldCheck",
+    image:
+      "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1800&auto=format&fit=crop",
+    description:
+      "Round-the-clock on-site personnel and discreet CCTV monitoring ensure total privacy and security throughout your stay.",
+    features: ["On‑site guard", "CCTV system", "Alarm system", "Safe deposit"],
+  },
+  {
+    name: "Room Service",
+    icon: "BellRing",
+    image:
+      "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?q=80&w=1800&auto=format&fit=crop",
+    description:
+      "From dawn coffee and fresh coconut water to midnight canapés, your personal villa host attends to every request with warm Sri Lankan hospitality.",
+    features: ["Personal host", "Breakfast in bed", "Evening turndown", "Laundry service"],
+  },
 ];
 
 // ------------------------------------------------------------
